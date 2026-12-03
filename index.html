@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arif Hussain | IT Student Portfolio</title>
+<meta name="description" content="Portfolio of Arif Hussain, 5th semester Information Technology student: projects, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#home">Arif Hussain</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#cricket">Cricket</a>
+    <a href="#contact">Contact</a>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch dark or light mode">Dark mode</button>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="board" role="img" aria-label="Scoreboard: Arif Hussain, Information Technology, 5th semester">
+      <div class="board-row board-head"><span>Player</span><span>Field</span><span>Sem</span></div>
+      <div class="board-row board-main">
+        <span class="name">Arif<br>Hussain</span>
+        <span class="field">IT</span>
+        <span class="sem">5</span>
+      </div>
+      <div class="board-foot">Information Technology student building web, database and networking projects. Cricket on the weekends.</div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn primary" href="#projects">View my projects</a>
+      <a class="btn" href="tel:+923400050087">Call 0340 0050087</a>
+      <a class="btn" href="https://wa.me/923400050087" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <ul class="stats">
+      <li><strong>5th</strong> semester</li>
+      <li><strong>6</strong> projects</li>
+      <li><strong>10+</strong> technologies</li>
+      <li><strong>1</strong> love: cricket</li>
+    </ul>
+  </section>
+
+  <section id="about" class="block">
+    <h2>About me</h2>
+    <div class="two-col">
+      <div class="prose">
+        <p>I'm Arif Hussain, a 5th semester student of Information Technology. I enjoy understanding how software, databases and networks work together, and turning ideas into small, working projects.</p>
+        <p>I am looking for an internship where I can learn from real teams, improve my skills and contribute to useful work.</p>
+        <p>Outside the classroom, cricket is my game. It taught me patience, teamwork and staying calm under pressure, which helps with debugging too.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Name</dt><dd>Arif Hussain</dd></div>
+        <div><dt>Studying</dt><dd>Information Technology</dd></div>
+        <div><dt>Semester</dt><dd>5th</dd></div>
+        <div><dt>Goal</dt><dd>Internship / entry-level IT role</dd></div>
+        <div><dt>Interest</dt><dd>Cricket</dd></div>
+        <div><dt>Phone</dt><dd>0340 0050087</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="skills" class="block">
+    <h2>Skills</h2>
+    <p class="lead">What I use in my studies and projects.</p>
+    <div class="skill-groups">
+      <div>
+        <h3>Web development</h3>
+        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li><li>Git &amp; GitHub</li></ul>
+      </div>
+      <div>
+        <h3>Programming</h3>
+        <ul class="tags"><li>C++</li><li>Python</li><li>Object-oriented programming</li><li>Data structures</li></ul>
+      </div>
+      <div>
+        <h3>Databases</h3>
+        <ul class="tags"><li>SQL</li><li>MySQL</li><li>ER diagrams</li><li>Normalization</li></ul>
+      </div>
+      <div>
+        <h3>Networking &amp; tools</h3>
+        <ul class="tags"><li>Cisco Packet Tracer</li><li>LAN / IP addressing</li><li>VS Code</li><li>MS Office</li></ul>
+      </div>
+      <div>
+        <h3>Soft skills</h3>
+        <ul class="tags"><li>Teamwork</li><li>Problem solving</li><li>Time management</li><li>Quick learner</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="block">
+    <h2>Projects</h2>
+    <p class="lead">Sample IT projects. Replace the links with your own GitHub pages.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="web">Web</button>
+      <button class="chip" data-filter="software">Software</button>
+      <button class="chip" data-filter="database">Database</button>
+      <button class="chip" data-filter="network">Networking</button>
+    </div>
+    <div class="projects">
+      <article class="card" data-cat="web">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive portfolio with dark mode, project filter and WhatsApp contact form.</p>
+        <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-cat="web">
+        <h3>Cricket Score Tracker</h3>
+        <p>Web app to record runs, wickets and overs for a match and show a live scoreboard.</p>
+        <ul class="tags small"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-cat="software">
+        <h3>Student Management System</h3>
+        <p>Console application to add, search, update and delete student records with file storage.</p>
+        <ul class="tags small"><li>C++</li><li>OOP</li><li>File handling</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-cat="software">
+        <h3>To-Do List App</h3>
+        <p>Simple task manager with priorities and due dates, saved between sessions.</p>
+        <ul class="tags small"><li>Python</li><li>JSON</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-cat="database">
+        <h3>Library Management Database</h3>
+        <p>Normalized database design with ER diagram and queries for books, members and issued records.</p>
+        <ul class="tags small"><li>MySQL</li><li>SQL</li><li>ERD</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+      <article class="card" data-cat="network">
+        <h3>Campus LAN Design</h3>
+        <p>Network plan for a small campus with VLANs, IP addressing and switch/router setup.</p>
+        <ul class="tags small"><li>Packet Tracer</li><li>VLAN</li><li>Subnetting</li></ul>
+        <a href="#" class="link">View on GitHub</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" class="block">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li>
+        <h3>BS Information Technology</h3>
+        <p class="when">Currently in 5th semester</p>
+        <p>Courses include programming, databases, networking, web technologies and software engineering.</p>
+      </li>
+      <li>
+        <h3>Intermediate</h3>
+        <p class="when">Completed</p>
+        <p>Add your college name and year here.</p>
+      </li>
+      <li>
+        <h3>Matriculation</h3>
+        <p class="when">Completed</p>
+        <p>Add your school name and year here.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="cricket" class="block pitch">
+    <h2>Cricket</h2>
+    <p class="lead">The game I never get tired of.</p>
+    <div class="pitch-grid">
+      <p>I love playing and following cricket. Batting, bowling or fielding, I like being part of the team and giving every match full effort.</p>
+      <p>Good cricket and good coding share the same habits: practice daily, learn from mistakes, and keep going after a bad over.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <p class="lead">Want to talk about an internship, a project or a cricket match? Send me a message.</p>
+    <div class="two-col">
+      <div class="contact-card">
+        <span class="label">Phone / WhatsApp</span>
+        <a class="phone" href="tel:+923400050087">0340 0050087</a>
+        <div class="hero-actions">
+          <a class="btn primary" href="tel:+923400050087">Call now</a>
+          <a class="btn" href="https://wa.me/923400050087" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <form id="contactForm" class="form">
+        <label for="fname">Your name</label>
+        <input id="fname" name="name" type="text" required autocomplete="name">
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" name="message" rows="5" required></textarea>
+        <button class="btn primary" type="submit">Send on WhatsApp</button>
+        <p class="note">This opens WhatsApp with your message ready to send.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; <span id="year">2026</span> Arif Hussain. Information Technology student.</p>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">Top</a>
+<script src="script.js"></script>
+</body>
+</html>
